@@ -114,3 +114,6 @@ _build/
 
 # poetry files
 pyproject.toml
+
+# intellij project files
+.idea/
